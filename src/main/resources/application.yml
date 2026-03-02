@@ -1,0 +1,15 @@
+spring.application.name: ALV Simulations
+
+deities:
+  flying-spaghetti-monster:
+    answer-frequency: 1000000
+
+hospital:
+  pray-to: "FlyingSpaghettiMonster"
+  simulation:
+    core-pool-size: 8
+    max-pool-size: 16
+    queue-capacity: 100
+    thread-name-prefix: treatment-exec-
+    wait-completion: true
+    await-termination-seconds: 10
